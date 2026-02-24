@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "MatLogix",
+    "slug": "2a2f2dea052-rn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "matlogix",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.matlogix.driver",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "MatLogix needs your location to show nearby orders and navigate to delivery locations.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "MatLogix needs your location to track deliveries in real-time.",
+        "NSCameraUsageDescription": "MatLogix needs camera access to capture delivery proof photos.",
+        "NSPhotoLibraryUsageDescription": "MatLogix needs photo library access to upload delivery proof."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.matlogix.driver",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      "expo-camera",
+      "expo-image-picker",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0f172a",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
